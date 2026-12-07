@@ -1,6 +1,12 @@
 
 ------
 
+__v1.1.0 @ 2026-12-07__
+  
+  - Updated Premium plan options.
+  
+---
+
 __v1.0.2 @ 2026-11-25__
   
   - Live BPM Detection: Measure the tempo of live recordings in real time.
