@@ -1,6 +1,13 @@
 
 ------
 
+__v1.2.0 @ 2026-12-10__
+  
+  - Added support for Mac.
+  - Updated the Settings view.
+  
+---
+
 __v1.1.0 @ 2026-12-07__
   
   - Updated Premium plan options.
