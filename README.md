@@ -1,6 +1,12 @@
 
 ------
 
+__v1.3.0 @ 2026-12-16__
+  
+  - Added a new Plus plan, offering a flexible middle tier between Lite and Pro.
+  
+---
+
 __v1.2.0 @ 2026-12-10__
   
   - Added support for Mac.
