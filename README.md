@@ -1,6 +1,12 @@
 
 ------
 
+__v1.4.1 @ 2026-12-26__
+  
+  - Supports batch analysis for multi-selected songs.
+  
+---
+
 __v1.3.0 @ 2026-12-16__
   
   - Added a new Plus plan, offering a flexible middle tier between Lite and Pro.
