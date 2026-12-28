@@ -1,6 +1,12 @@
 
 ------
 
+__v1.5.0 @ 2026-12-28__
+  
+  - Support for Apple Watch.
+  
+---
+
 __v1.4.1 @ 2026-12-26__
   
   - Supports batch analysis for multi-selected songs.
